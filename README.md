@@ -8,8 +8,8 @@ currently in development.
 - GPU-based procedural vegetation generation with compute shaders
 - Atmospheric rendering
 - Cascaded Shadow Maps
-- 
-<img width="1012" height="940" alt="image" src="https://github.com/user-attachments/assets/17f3acdb-a8a5-46bd-b4de-8aa2d625e046" />
+
+<img width="506" height="470" alt="image" src="https://github.com/user-attachments/assets/17f3acdb-a8a5-46bd-b4de-8aa2d625e046" />
 
 [Watch the latest video](https://www.youtube.com/watch?v=IGZPuPT_LKw)
 
